@@ -48,7 +48,7 @@
        </a>
 </div>
         <a href="https://github.com/gabriel-preti-ferraz">
-      <img src="https://github-readme-activity-graph.vercel.app/graph?username=gabriel-preti-ferraz&theme=react-dark"
+      <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=gabriel-preti-ferraz&theme=react-dark&area=true&hide_border=true"
            </a>
 <!-- Status, linguagens mais utilizadas e gráfico de atividades !-->  
 
